@@ -4,7 +4,7 @@ Shared project guide for coding agents (Claude Code, Codex, etc.). Agent-specifi
 
 ## Project Overview
 
-`sportscape-sim-nba` is the Sportscape NBA season simulator. Python library + FastAPI HTTP service. The engine simulates NBA seasons from per-team strength ratings → returns standings, playoff brackets, championship odds.
+`sportscape-nba-sim` is the Sportscape NBA season simulator. Python library + FastAPI HTTP service. The engine simulates NBA seasons from per-team strength ratings → returns standings, playoff brackets, championship odds.
 
 Part of the **Sportscape** brand — sports data viz + games built on free/community sports data. Companion repos:
 - [`frontoffice`](https://github.com/sportscape/frontoffice) — the consumer GM workbench (the primary client of this sim)
@@ -20,8 +20,8 @@ Sim engines have broader value than any one app. Naming this under the `sportsca
 ## Architecture
 
 ```
-sportscape-sim-nba/
-├── sportscape_sim_nba/
+sportscape-nba-sim/
+├── sportscape_nba_sim/
 │   ├── engine.py          # core sim — pure Python, deterministic with seed
 │   ├── models.py          # Pydantic schemas (public API surface)
 │   ├── api.py             # FastAPI HTTP wrapper
@@ -59,7 +59,7 @@ pip install -e ".[dev]"
 pytest -v
 
 # Run the HTTP service locally
-uvicorn sportscape_sim_nba.api:app --reload
+uvicorn sportscape_nba_sim.api:app --reload
 # → http://localhost:8000/docs
 ```
 

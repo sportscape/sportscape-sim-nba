@@ -1,7 +1,7 @@
 """FastAPI HTTP wrapper for the sim engine.
 
 Run locally:
-    uvicorn sportscape_sim_nba.api:app --reload
+    uvicorn sportscape_nba_sim.api:app --reload
 
 Docs at /docs (Swagger) and /redoc.
 """
@@ -15,7 +15,7 @@ from .engine import sim_season, sim_seasons_n
 from .models import SeasonResult, SimDistribution, SimDistributionRequest, SimRequest
 
 app = FastAPI(
-    title="sportscape-sim-nba",
+    title="sportscape-nba-sim",
     version=__version__,
     description="NBA season simulator. Part of Sportscape.",
 )

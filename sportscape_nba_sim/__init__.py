@@ -1,4 +1,4 @@
-"""sportscape-sim-nba: NBA season simulator."""
+"""sportscape-nba-sim: NBA season simulator."""
 
 from .engine import sim_season, sim_seasons_n
 from .models import SeasonResult, SimDistribution

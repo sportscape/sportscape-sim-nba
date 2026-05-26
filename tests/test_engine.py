@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from sportscape_sim_nba import sim_season, sim_seasons_n
-from sportscape_sim_nba.teams import ALL_TEAMS
+from sportscape_nba_sim import sim_season, sim_seasons_n
+from sportscape_nba_sim.teams import ALL_TEAMS
 
 
 def default_strengths() -> dict[str, float]:

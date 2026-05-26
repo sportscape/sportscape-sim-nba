@@ -1,4 +1,4 @@
-# sportscape-sim-nba
+# sportscape-nba-sim
 
 NBA season simulator. Part of [Sportscape](https://github.com/sportscape).
 
@@ -7,13 +7,13 @@ A Python library + HTTP service that simulates NBA seasons — final standings, 
 ## Install
 
 ```bash
-pip install sportscape-sim-nba
+pip install sportscape-nba-sim
 ```
 
 ## Use as a library
 
 ```python
-from sportscape_sim_nba import sim_season, sim_seasons_n
+from sportscape_nba_sim import sim_season, sim_seasons_n
 
 # One season
 result = sim_season({
@@ -32,8 +32,8 @@ print(dist.win_totals_p50["BOS"])       # median wins
 ## Use as a service
 
 ```bash
-pip install "sportscape-sim-nba[server]"
-uvicorn sportscape_sim_nba.api:app
+pip install "sportscape-nba-sim[server]"
+uvicorn sportscape_nba_sim.api:app
 ```
 
 Then:
@@ -46,7 +46,7 @@ curl -X POST localhost:8000/sim/season \
 ## Architecture
 
 ```
-sportscape_sim_nba/
+sportscape_nba_sim/
 ├── engine.py      # core sim (pure Python, deterministic with seed)
 ├── models.py      # Pydantic schemas for the public API
 ├── api.py         # FastAPI HTTP wrapper
